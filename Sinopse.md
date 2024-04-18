@@ -1,1 +1,2 @@
-a
+
+O jogo se passa em um futuro pós-apocalíptico, onde após eventos de uma guerra nuclear, os seres humanos foram extintos e os animais sofreram mutações, ganhando consciência e evoluindo. Nosso protagonista é uma tilápia que precisa perseguir seu objetivo e juntar relíquias de diferentes lugares para alcançá-lo.
