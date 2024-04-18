@@ -8,7 +8,9 @@ A primeira fase se passará na Nascente do rio Tietê, onde será localizada a v
 A segunda fase se passará no Parque Nascentes do rio Tietê, um ambiente com muitas árvores e inimigos voadores, sendo uma fase predominantemente de tiros. Os animais que iremos utilizar serão o Falcão, a Cabeça Seca e o João-de-Barro, sendo o Falcão um mini boss da fase. A música que iremos incluir nesta fase será 'Welcome To The Jungle' do Guns N' Roses. Essa música foi escolhida por ser mais agitada e representar melhor a natureza do ambiente onde o protagonista se encontra. Além disso, o título da música, em tradução literal, significa 'Bem-Vindo à Selva', o que se alinha perfeitamente com o cenário da fase.
 
 
+### Fase 3:
+A terceira fase se passará no Mosteiro de São Bento, onde terá um ambiente mais sombrio com insetos mutantes assustadores. Os animais que iremos utilizar serão a Mosca, a Sanguessuga e a Centopeia, sendo a Mosca o mini boss da fase. A música que iremos incluir nesta fase será 'Catedrais em Chamas' do Plastique Noir. Essa música foi escolhida por se adequar ao ambiente religioso corrompido do mosteiro e faz uma analogia às chamas sobre a catedral, criando uma atmosfera ainda mais sinistra e intensa para a jogabilidade.
 
 
-
-
+### Fase 4:
+A quarta fase se passará no Ceasa, onde será um ambiente desértico com algumas mecânicas de água, lembrando um pouco o Velho Oeste. Os animais que iremos utilizar serão o Muriqui do Norte, o Mico-leão-dourado e o Bugio, sendo o Mico-leão-dourado o mini boss da fase. A música que iremos incluir nesta fase será 'A Morte do Vaqueiro'. Essa música foi escolhida por se adequar ao ambiente seco e árido do Ceasa, criando uma atmosfera que remete ao cenário desafiador e perigoso que os jogadores enfrentarão.
