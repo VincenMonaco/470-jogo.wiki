@@ -5,9 +5,12 @@
 ## Referencias para a Fase 1.
 
 ![download](https://github.com/VincenMonaco/470-jogo/assets/127865406/e1457f9f-8e14-4ad3-9be7-4e76d4ca6a4e)
+![capsule_616x353](https://github.com/VincenMonaco/470-jogo/assets/127865406/b46fe176-b8cb-49e9-8e4d-16825d50f58a)
+
 
 ## Referencias para a Fase 2.
 ![images](https://github.com/VincenMonaco/470-jogo/assets/127865406/827b119d-2634-4099-ba0e-cf10546ec8d0)
+![download (1)](https://github.com/VincenMonaco/470-jogo/assets/127865406/dcc6780c-b7a7-4e24-b786-54ccf1575b20)
 
 
 ## Referencias para a Fase 3.
