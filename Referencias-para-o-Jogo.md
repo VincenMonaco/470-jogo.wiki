@@ -4,14 +4,16 @@
 
 ## Referencias para a Fase 1.
 
-![download](https://github.com/VincenMonaco/470-jogo/assets/127865406/e1457f9f-8e14-4ad3-9be7-4e76d4ca6a4e)
-![capsule_616x353](https://github.com/VincenMonaco/470-jogo/assets/127865406/b46fe176-b8cb-49e9-8e4d-16825d50f58a)
+![61eTT+-chfL _AC_SL1001_](https://github.com/VincenMonaco/470-jogo/assets/128325280/1ecd0f98-fd90-42f8-a665-b431f91b37b5)
+
+![th](https://github.com/VincenMonaco/470-jogo/assets/128325280/cdf744b4-91e9-4661-81d3-9ad526143910)
 
 
 ## Referencias para a Fase 2.
-![images](https://github.com/VincenMonaco/470-jogo/assets/127865406/827b119d-2634-4099-ba0e-cf10546ec8d0)
-![download (1)](https://github.com/VincenMonaco/470-jogo/assets/127865406/dcc6780c-b7a7-4e24-b786-54ccf1575b20)
 
+![th](https://github.com/VincenMonaco/470-jogo/assets/128325280/581d49dd-bcf4-4b5d-a515-2f69e999c743)
+
+![maxresdefault](https://github.com/VincenMonaco/470-jogo/assets/128325280/ee8e3d15-58c7-4f60-8f6e-0ddaf94d343f)
 
 ## Referencias para a Fase 3.
 ![82cfac6f58f023f6506924737454f0a745c9dec5_hq](https://github.com/VincenMonaco/470-jogo/assets/129300311/5da2728e-d4a4-4896-a38e-127d9f05ab5c)
