@@ -26,6 +26,8 @@
 
 ## Referencias para a Fase 5.
 ![Etec-Prof-Basilides-de-Godoy-scaled](https://github.com/VincenMonaco/470-jogo/assets/129300311/572fa987-6c2a-47f6-9e5a-9322a67ab636)
+
 ![apps 31241 70173344040333382 7556a572-f895-4b02-bc86-3628504df971](https://github.com/VincenMonaco/470-jogo/assets/129300311/bac6506f-2bb0-4919-a19f-c198feb438c4)
+
 ![capitao-nascimento-ator-wagner-moura](https://github.com/VincenMonaco/470-jogo/assets/129300311/0ba1bef6-b815-4065-a87d-09b66432fa88)
 
