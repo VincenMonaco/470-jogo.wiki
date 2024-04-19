@@ -4,8 +4,10 @@
 
 ## Referencias para a Fase 1.
 
+![download](https://github.com/VincenMonaco/470-jogo/assets/127865406/e1457f9f-8e14-4ad3-9be7-4e76d4ca6a4e)
 
 ## Referencias para a Fase 2.
+![images](https://github.com/VincenMonaco/470-jogo/assets/127865406/827b119d-2634-4099-ba0e-cf10546ec8d0)
 
 
 ## Referencias para a Fase 3.
