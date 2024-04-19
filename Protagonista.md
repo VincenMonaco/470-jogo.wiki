@@ -1,1 +1,1 @@
-Protagonista
+O protagonista será uma tilapia humanoide verde que tem um temperamento pacifico, ele usara roupas militares com um aquario na cabeça para conseguir respirar.
