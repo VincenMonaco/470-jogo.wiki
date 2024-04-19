@@ -11,7 +11,7 @@
 
 ## Referencias para a Fase 2.
 
-![th](https://github.com/VincenMonaco/470-jogo/assets/128325280/581d49dd-bcf4-4b5d-a515-2f69e999c743)
+![6021751b7fb3b1ee48e2f537a97080a3--rayman-origins-wii-games](https://github.com/VincenMonaco/470-jogo/assets/128325280/9621f69d-6e2d-4fac-8946-a404de03e8b5)
 
 ![maxresdefault](https://github.com/VincenMonaco/470-jogo/assets/128325280/ee8e3d15-58c7-4f60-8f6e-0ddaf94d343f)
 
