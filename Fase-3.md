@@ -1,0 +1,2 @@
+Fase 3:
+A terceira fase se passará no Mosteiro de São Bento, onde terá um ambiente mais sombrio com insetos mutantes assustadores. Os animais que iremos utilizar serão a Mosca, a Sanguessuga e a Centopeia, sendo a Mosca o mini boss da fase. A música que iremos incluir nesta fase será 'Catedrais em Chamas' do Plastique Noir. Essa música foi escolhida por se adequar ao ambiente religioso corrompido do mosteiro e faz uma analogia às chamas sobre a catedral, criando uma atmosfera ainda mais sinistra e intensa para a jogabilidade.
