@@ -5,5 +5,3 @@ aqui está a lista atualizada das músicas utilizadas nas fases principais:
 3. Fase 3: Mosteiro de São Bento - "Catedrais em Chamas" 
 4. Fase 4: Ceasa - "A Morte do Vaqueiro" 
 5. Fase 5: Etec Basilides De Godoy - "Diario de um Detento"
-
-Para a quinta fase, ainda vamos escolher a música que melhor se adapte ao ambiente e à atmosfera que desejamos criar.
