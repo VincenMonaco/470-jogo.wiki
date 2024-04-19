@@ -1,0 +1,2 @@
+Fase 4:
+A quarta fase se passará no Ceasa, onde será um ambiente desértico com algumas mecânicas de água, lembrando um pouco o Velho Oeste. Os animais que iremos utilizar serão o Muriqui do Norte, o Mico-leão-dourado e o Bugio, sendo o Mico-leão-dourado o mini boss da fase. A música que iremos incluir nesta fase será 'A Morte do Vaqueiro'. Essa música foi escolhida por se adequar ao ambiente seco e árido do Ceasa, criando uma atmosfera que remete ao cenário desafiador e perigoso que os jogadores enfrentarão.
