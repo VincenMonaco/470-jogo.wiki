@@ -9,6 +9,10 @@
 
 
 ## Referencias para a Fase 3.
+![82cfac6f58f023f6506924737454f0a745c9dec5_hq](https://github.com/VincenMonaco/470-jogo/assets/129300311/5da2728e-d4a4-4896-a38e-127d9f05ab5c)
+![Castlevania-Lords-of-Shadow-2-4](https://github.com/VincenMonaco/470-jogo/assets/129300311/44475588-2d36-4f70-970f-43377ad31181)
+![MosteiroSBento-SP](https://github.com/VincenMonaco/470-jogo/assets/129300311/60a057ec-cd1f-4e81-9b4f-bf1032fd14d7)
+![mosteiro-sc3a3o-bento](https://github.com/VincenMonaco/470-jogo/assets/129300311/a7eeafcb-e0f9-4963-a8d1-08782f45dac6)
 
 
 ## Referencias para a Fase 4.
